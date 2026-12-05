@@ -8,6 +8,15 @@ The software brings structure inputs, model selection, calculation settings, tra
 
 **Current version — 0.1.1.** Python 3.11 or later is required. The Windows launcher automates installation and startup. The Python engine also runs on Linux, including WSL.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [What you can calculate](#what-you-can-calculate) · [Calculation methods](#calculation-methods)
+- **Getting started** · [Quick start on Windows](#quick-start-on-windows) · [Installation options](#installation-options)
+- **Evidence and limitations** · [Validation and interpretation](#validation-and-interpretation)
+- **License and citation** · [Research provenance and licensing](#research-provenance-and-licensing)
+<!-- readme-navigation:end -->
+
 ## What you can calculate
 
 | Workflow | Required structures | Method | Main results |
